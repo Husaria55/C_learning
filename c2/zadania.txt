@@ -1,0 +1,94 @@
+Napisz program, który zliczy liczbę wystąpień każdej z liter w zdaniu. Wypisz tylko te, które wystąpiły co najmniej raz, wg alfabetu, duże litery. Zdanie wpisane jest przez użytkownika. Nie rozróżniamy dużych i małych liter. Pomijamy białe znaki, np. spacje, nowe linie. Zliczamy tylko litery, nie cyfry.
+
+Format wydruku 'LITERA':LICZBAx ...
+
+Przykład:
+
+We: Ala ma kota
+
+Wy. 'A':4x 'K':1x 'L':1x 'M':1x 'O':1x 'T':1x 
+
+###################################################
+
+Napisz program realizujący:
+Wypełnij tablicę 200 elementową liczbami losowymi typu int z zakresu 0..1000, w osobnych pętlach oblicz i wypisz:
+
+    średnią, minimalną, maksymalną wartości
+    najdłuższy spójny, rosnący ciąg
+    najdłuższy spójny, malejący ciąg
+
+#####################################################
+
+Napisz program ...
+Wczytaj (fgets()) tekst zawierający liczby oddzielone przecinkami (max. 100 liczb) do tablicy, następnie (np.:
+
+    wypisz ile wczytano liczb,
+    posortuj tablicę
+    wypisz ostatnie 10 elementy tablicy, jeśli liczba elementów była mniejsza niż 10, to wypisz całą tablicę
+
+Porada:
+
+    funkcja strtok() ze <string.h> działa podobnie jak split() w Pythonie
+
+##########################################################
+
+Napisz program, który określi czy wczytany ciąg znaków jest palindromem tekstowym Palindrom. Wypisz odpowiedni komunikat "To jest palindrom" lub "To nie jest palindrom".
+
+ Uwagi: 
+
+    nie rozróżniamy dużych i małych liter
+    pomijamy białe znaki, np. spacje
+
+Przykład:
+
+We: A to kawa kota
+
+Wy: To jest palindrom
+Mogą się przydać:
+
+    strlen() ze string.h
+    islower(), isupper(), tolower(), toupper() z ctype.h
+
+##########################################################
+
+Utwórz i wypisz macierz 5×5 gdzie na przekątnych będzie wstawiona wczytana (scanf) liczba typu 'int', a pozostałe elementy będą równe 0.  Format wyniku - macierz liczb. Dla błędnych danych wejściowych (nieliczba, litera, liczba mniejsza od 0) program wypisuje komunikat Error.
+
+Przykład:
+
+We: 2
+
+Wy: 
+
+2 0 0 0 2
+0 2 0 2 0
+0 0 2 0 0
+0 2 0 2 0
+2 0 0 0 2
+
+##########################################################
+
+Napisz program przeliczający dowolną liczbę o podstawie z zakresu 2..9 na liczbę dziesiętną. Gdy pojawią się błędne dane program wypisuje Error.
+
+Na wejściu: liczba podana znakowo (char[]) oraz podstawa (liczba całkowita z zakresu 2..9),
+
+Na wy liczba o podstawie 10. 
+
+Np. liczbę dwójkową '0101' na dziesiętną '5'.
+
+Przykład:
+We: 0101 2
+Wy: 5
+
+##########################################################
+
+Napisz program w C wykorzystujący Sito Eratostenesa do wyznaczenia liczb pierwszych z zakresu [2,n].  Dla błędnych danych 'n<2, n>MAXN, program wypisuje komunikat Range error
+
+Uwaga: Do działania sita wykorzystujemy tablicę o stałym rozmiarze, np. 1000 określonym  makrodefinicją 
+
+#define MAXN 1000
+..........
+int tabPierw[MAXN];
+
+Przykład:
+We: 100
+Wy: 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97

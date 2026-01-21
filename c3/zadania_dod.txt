@@ -1,0 +1,23 @@
+Napisz funkcję liczącą całkę oznaczoną zadanej funkcji metodą Monte Carlo.
+
+Napisz funkcję liczącą liczbę 𝛑 metodą Monte Carlo Metoda_Monte_Carlo
+
+Napisz funkcję liczącą całkę oznaczoną zadanej funkcji metodą prostokątów Całkowanie_numeryczne
+
+Napisz funkcje obliczającą wartość pierwiastka kwadratowego wpisanej liczby metodą Newtona Metoda_Newtona
+
+    wersja 1 - iteracyjnie. sqrtIter
+    wersja 2 - rekurencyjnie sqrtRecur
+
+Uwaga: eps<=0.01
+Podpowiedź:
+
+można użyć funkcji pomocniczej (rekurencyjnej!):
+
+double sqrtRecurX(double a, double xld);
+
+i ją wywołać:
+
+double sqrtRecur(double number){
+    return sqrtRecurX(number,1);
+}

@@ -1,0 +1,26 @@
+Napisz funkcje szyfrującą i deszyfrującą wykorzystujące szyfr Cezara Szyfr_Cezara. Parametrem funkcji jest klucz, alfabet,  tekst do szyfrowania i tablica na zaszyfrowany tekst.
+
+Dozwolone są tylko znaki z alfabetu "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz ". W przypadku powodzenia funkcja zwraca 1 (true), w przeciwnym wypadku : 0 (false);
+
+Prototypy funkcji:
+
+int szyfrujCezar(int klucz, char alf[], char txt[],char wyn[]);
+int dekodujCezar(int klucz, char alf[], char txt[],char wyn[]);
+
+Przykład wywołania: 
+
+szyfrujCezar(3,alfabet,"Ala ma kota",txtSz);
+dekodujCezar(3,alfabet,"DodCpdCnrwd",tekst);
+
+
+Napisz funkcję sprawdzającą, czy podany ciąg znaków jest poprawnym znakiem wywoławczym krótkofalarskim.
+Opis: Znak wywoławczy to unikalny ciąg liter i cyfr, który zawiera: prefiks (HF, SN, SO, SP, SQ, SR, 3Z), cyfrę i kombinację maksymalnie czterech liter i cyfr (na ostatniej pozycji musi być litera). Po cyfrze jest przynajmniej jeden znak. Funkcja zwraca 1 jeśli znak jest poprawny lub 0 w przeciwnym przypadku. 
+
+Przykłady poprawne 'SP9RTJ', 'SP1B', 'HF5ALA'.
+
+
+Napisz funkcje liczące n-tą liczbę ciągu Fibonacciego. Iteracyjnie i rekurencyjnie. Zakładamy, że pierwszy wyraz ciągu to 1, a nie 0.
+
+
+Napisz funkcje liczące silnię iteracyjnie i rekurencyjnie.
+Prototypy fukcji:
