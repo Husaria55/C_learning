@@ -48,7 +48,7 @@ int main(){
     char tekst[]="Hello Worl1#23";
     char zaszyfrowany[100];
     char odszyfrowany[100];
-    int klucz=5;
+    int klucz=300;
 
     int a = szyfrujCezar(klucz,alfabet,tekst,zaszyfrowany);
     printf("Zaszyfrowany tekst: %s\n",zaszyfrowany);
